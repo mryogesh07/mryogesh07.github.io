@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official personal website of Hacker – Rathod Yogesh from Balasinor, Gujarat.">
+  <title>HACKER | Rathod Yogesh</title>
+  <style>
+    :root { --bg:#090b12; --panel:#141927; --text:#f5f6fb; --muted:#b8bfd0; --red:#ff334f; --line:#293147; }
+    * { box-sizing:border-box }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--text); background:radial-gradient(circle at 80% 0%,#3a1423 0,transparent 35%),var(--bg); line-height:1.6; }
+    .wrap { width:min(920px,92%); margin:auto; }
+    header { padding:70px 0 42px; text-align:center; }
+    .tag { display:inline-block; border:1px solid #743044; color:#ff8da0; border-radius:99px; padding:6px 14px; letter-spacing:2px; font-size:12px; }
+    h1 { margin:18px 0 4px; font-size:clamp(38px,8vw,72px); letter-spacing:2px; }
+    h1 span { color:var(--red); }
+    .subtitle { color:var(--muted); margin:0; font-size:18px; }
+    .motto { margin:24px auto 0; font-weight:bold; letter-spacing:1px; }
+    .motto span { color:#ff7589; }
+    main { padding-bottom:60px; }
+    section { background:rgba(20,25,39,.92); border:1px solid var(--line); border-radius:18px; padding:24px; margin:18px 0; }
+    h2 { margin:0 0 14px; font-size:21px; }
+    p { margin:8px 0; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .item { background:#0d1220; border:1px solid var(--line); border-radius:12px; padding:14px; }
+    .label { display:block; color:#ff8da0; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
+    .value { display:block; margin-top:4px; font-weight:600; }
+    a { color:#ff8da0; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .buttons { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+    .btn { display:inline-block; background:var(--red); color:white; padding:11px 18px; border-radius:10px; font-weight:bold; }
+    .btn.secondary { background:#252d42; border:1px solid #3b4661; }
+    footer { text-align:center; color:#8e96aa; padding:22px 0 36px; font-size:13px; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <span class="tag">OFFICIAL PERSONAL WEBSITE</span>
+    <h1><span>HACKER</span></h1>
+    <p class="subtitle">Rathod Yogesh · Balasinor, Gujarat, India</p>
+    <p class="motto">DIFFERENT NAME 👑 &nbsp; DIFFERENT GAME 🎮<br><span>DIFFERENT LEVEL 💯</span></p>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>About Me</h2>
+      <p>Hello! I am Rathod Yogesh, also known as HACKER. This is my personal website where you can find my introduction, education and social profile.</p>
+    </section>
+
+    <section>
+      <h2>Personal Details</h2>
+      <div class="grid">
+        <div class="item"><span class="label">Full Name</span><span class="value">Rathod Yogesh</span></div>
+        <div class="item"><span class="label">Nickname</span><span class="value">HACKER</span></div>
+        <div class="item"><span class="label">Location</span><span class="value">Balasinor, Gujarat, India</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="grid">
+        <div class="item"><span class="label">Bachelor's Degree</span><span class="value">B.Sc. – Completed</span></div>
+        <div class="item"><span class="label">Master's Degree</span><span class="value">M.Sc. – Currently Pursuing</span></div>
+      </div>
+      <p>College: NavGujrat Science College, Balasinor.</p>
+    </section>
+
+    <section>
+      <h2>My Social Profiles</h2>
+      <p>Connect with me on social media:</p>
+      <div class="buttons">
+        <a class="btn" href="https://www.instagram.com/mr.yogesh03_/" target="_blank" rel="noopener">Instagram @mr.yogesh03_</a>
+        <a class="btn secondary" href="https://github.com/mryogesh07" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p style="font-size:13px">Facebook profile link can be added after you share your profile URL.</p>
+    </section>
+
+    <section>
+      <h2>My Motto</h2>
+      <p><strong>DIFFERENT NAME. DIFFERENT GAME. DIFFERENT LEVEL.</strong></p>
+      <p>OUT OF SIGHT, OUT OF MIND.</p>
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year"></span> HACKER – Rathod Yogesh. Personal website.</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
